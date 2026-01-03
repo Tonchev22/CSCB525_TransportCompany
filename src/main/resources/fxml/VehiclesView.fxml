@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="bg.nbu.cscb525.ui.VehiclesController"
+      spacing="10">
+
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Add" onAction="#onAdd"/>
+        <Button text="Edit" onAction="#onEdit"/>
+        <Button text="Delete" onAction="#onDelete"/>
+        <Button text="Refresh" onAction="#onRefresh"/>
+    </HBox>
+
+    <TableView fx:id="table" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="70"/>
+            <TableColumn fx:id="colCompany" text="Company" prefWidth="220"/>
+            <TableColumn fx:id="colType" text="Type" prefWidth="180"/>
+            <TableColumn fx:id="colPlate" text="Plate" prefWidth="150"/>
+            <TableColumn fx:id="colCapPeople" text="Cap (people)" prefWidth="120"/>
+            <TableColumn fx:id="colCapWeight" text="Cap (weight)" prefWidth="130"/>
+        </columns>
+    </TableView>
+
+</VBox>

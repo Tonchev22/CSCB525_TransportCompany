@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="bg.nbu.cscb525.ui.MainController">
+
+    <center>
+        <TabPane>
+            <tabs>
+                <Tab text="Companies">
+                    <content>
+                        <fx:include source="CompaniesView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Clients">
+                    <content>
+                        <fx:include source="ClientsView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Vehicles">
+                    <content>
+                        <fx:include source="VehiclesView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Employees">
+                    <content>
+                        <fx:include source="EmployeesView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Transports">
+                    <content>
+                        <fx:include source="TransportsView.fxml"/>
+                    </content>
+                </Tab>
+
+                <Tab text="Reports">
+                    <content>
+                        <fx:include source="ReportsView.fxml"/>
+                    </content>
+                </Tab>
+            </tabs>
+        </TabPane>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="bg.nbu.cscb525.ui.ReportsController"
+      spacing="10">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Button text="Refresh" onAction="#onRefresh"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Label text="Revenue between:"/>
+        <TextField fx:id="fromField" promptText="from (e.g. 2026-01-01 00:00)" prefWidth="220"/>
+        <TextField fx:id="toField" promptText="to (e.g. 2026-01-31 23:59)" prefWidth="220"/>
+        <Button text="Calculate" onAction="#onCalculatePeriod"/>
+    </HBox>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Total transports:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Label fx:id="totalTransportsLabel" text="0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Total revenue (sum price):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Label fx:id="totalRevenueLabel" text="0" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Revenue (period):" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Label fx:id="periodRevenueLabel" text="-" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <TitledPane text="Transports per driver" expanded="true">
+        <content>
+            <TextArea fx:id="perDriverText" editable="false" wrapText="false" prefRowCount="10"/>
+        </content>
+    </TitledPane>
+
+    <TitledPane text="Revenue per driver" expanded="true">
+        <content>
+            <TextArea fx:id="revenuePerDriverText" editable="false" wrapText="false" prefRowCount="10"/>
+        </content>
+    </TitledPane>
+</VBox>
